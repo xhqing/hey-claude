@@ -1,0 +1,6 @@
+MONETIZATION.md
+
+# Secrets — never commit local gateway/skill configs
+.env
+**/.env
+.DS_Store
